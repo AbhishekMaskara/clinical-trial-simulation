@@ -1,0 +1,7 @@
+"STUDYID","DOMAIN","ETCD","ELEMENT","TESTRL","TEENRL","TEDUR"
+"ONCO-2026-001","TE","SCRN","Screening Phase","Informed Consent Signed","Randomization","P28D"
+"ONCO-2026-001","TE","TRT_A21","Standard Chemo (ABX-99 10mg)","Day 1 of Cycle (ARM A)","Day 21 of Cycle","P21D"
+"ONCO-2026-001","TE","REST_A7","Standard Rest Period","Day 22 of Cycle (ARM A)","Day 28 of Cycle","P7D"
+"ONCO-2026-001","TE","TRT_B14","High Dose Chemo (ABX-99 20 mg)","Day 1 of Cycle (ARM B)","Day 14 of Cycle","P14D"
+"ONCO-2026-001","TE","REST_B14","Extended Rest Period","Day 15 of Cycle (ARM B)","Day 28 of Cycle","P14D"
+"ONCO-2026-001","TE","FUP","Survival Follow-up","End of Treatment / Progression","Death or End of Study",""
