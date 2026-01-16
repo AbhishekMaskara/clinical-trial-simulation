@@ -78,7 +78,7 @@ This repository focuses on:
 
 Encoding trial architecture using CDISC Trial Design concepts (TE, TA, TV, TI)
 
-Preparing simulation-ready representations of protocol logic
+Preparing simulation-ready representations of protocol logic using Stochastic Agent Based Simulation in Python
 
 Exploring synthetic clinical data generation (in progress)
 
